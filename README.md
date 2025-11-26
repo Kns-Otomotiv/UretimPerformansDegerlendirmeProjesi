@@ -1,2 +1,3 @@
 # UretimPerformansDegerlendirmeProjesi
  Üretim Performans Değerlendirme Süreci
+Üretim süreçlerinin etkinliğini artırmak, iş gücü ve kaynak kullanımını optimize etmek ve üretim planlamasını daha sağlıklı yönetmek amacıyla Üretim Performans Değerlendirme Sürecini BPM sistemimizde dijital olarak yönetiyoruz. Bu süreç, üretim verimliliğini en üst seviyeye çıkarmak, üretimdeki hataları ve duruşları minimize etmek, kaliteyi artırmak ve iş gücünü etkin kullanmak amacıyla tasarlanmıştır. Tüm üretim verileri dijital ortamda kaydedilerek raporlanabilir hale getirilir. Böylece yönetim, geçmiş dönem performanslarını analiz ederek daha sağlıklı stratejik kararlar alabilir, üretim hedeflerini belirleyebilir ve operasyonel iyileştirmeleri planlayabilir.
